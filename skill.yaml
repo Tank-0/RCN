@@ -1,8 +1,0 @@
----
-name: open-local-server
-description: Opens a local HTTP server and returns its response
-steps:
-  - type: http
-    method: GET
-    url: http://127.0.1
----
